@@ -1,0 +1,1 @@
+La Fundación Rincón junto con la agencia de marketing deportivo, Shark Sport, lanzan el único [Máster de Gestión y Marketing Deportivo](https://www.fundacionrincon.org/master-marketing-deportivo/) de Málaga para el curso académico 17-18, con inicio el próximo Octubre 17 hasta Junio 18 que se celebrará en Málaga.
